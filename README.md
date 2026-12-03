@@ -1,13 +1,13 @@
 # Blinkit-dashboard
-1. Project Title
+1. Project Title-
    
    •Blinkit Sales & Outlet Performance Dashboard
 
-2. Short Description / Purpose
+2. Short Description / Purpose-
    
    •An interactive single-page Power BI dashboard designed to analyze Blinkit's grocery retail performance across product categories, fat-content segments, and outlet characteristics. It gives stakeholders a unified view of      revenue, average order/item sales, item volume, and customer ratings to spot top-performing categories, compare outlet tiers, and evaluate historical establishment trends.
 
-3. Tech Stack
+3. Tech Stack-
 
    •BI & Visualization: Microsoft Power BI (PBIR report format)
    
@@ -15,13 +15,13 @@
    
    •Data Preparation: Power Query (type detection and table modeling)
 
-4. Data Source
+4. Data Source-
    
    •Embedded Semantic Model Table: BlinkIT Grocery Data (imported into the Power BI data model; the underlying connector/file path is inside the compressed DataModel binary and not stored in plain text)
    
    •Key Fields Used: Sales, Item Type, Item Fat Content, Item Visibility, Outlet Type, Outlet Size, Outlet Location Type, and Outlet Establishment Year
 
-5. Highlights / Features
+5. Highlights / Features-
    
    •Executive KPI Cards: Four top-level cards displaying Total Sales, Avg. Sales, No. of Items, and Avg. Rating at a glance.
    
@@ -34,3 +34,6 @@
    •Outlet Segmentation & Matrix Summary: A donut chart (Total Sales by Outlet Size), a funnel chart (Sum of Sales by Outlet Location Type), and a summary matrix (Outlet Type) consolidating Total Sales, Avg. Sales, Avg.          Rating, No. of Items, and Item Visibility in one view.
    
    •Branded Interactive Layout: Custom Blinkit-branded header ("blink it – India's Last Minute App" / "Blinkit DashBoard") with cross-filtering and enhanced tooltips enabled across visuals.
+
+6. Screenshot-
+   Example: Dashboard Preview (https://github.com/choprasdivyansh-lab/Blinkit-dashboard/blob/main/Blinkit-dashboard-coverpage.png)
