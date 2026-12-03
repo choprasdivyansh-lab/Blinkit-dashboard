@@ -37,4 +37,4 @@
 
 6. Screenshot-
    
-   Example: Dashboard Preview (https://github.com/choprasdivyansh-lab/Blinkit-dashboard/blob/main/Blinkit-dashboard-coverpage.png)
+   Example: Dashboard Preview ( https://github.com/choprasdivyansh-lab/Blinkit-dashboard/blob/main/Blinkit-dashboard-coverpage.png )
