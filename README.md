@@ -36,4 +36,5 @@
    •Branded Interactive Layout: Custom Blinkit-branded header ("blink it – India's Last Minute App" / "Blinkit DashBoard") with cross-filtering and enhanced tooltips enabled across visuals.
 
 6. Screenshot-
+   
    Example: Dashboard Preview (https://github.com/choprasdivyansh-lab/Blinkit-dashboard/blob/main/Blinkit-dashboard-coverpage.png)
